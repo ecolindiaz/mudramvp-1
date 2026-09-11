@@ -12,9 +12,9 @@ This document tracks the implementation progress of the Technical Structure Scor
 
 **Reference Documents:**
 - `docs/implementation/TECHNICAL_STRUCTURE_IMPLEMENTATION_PLAN.md` - Full implementation plan
-- `FIRECRAWL_DOCUMENTATION.md` - Firecrawl API reference
-- `DOMPARSER_DOCUMENTATION.md` - DOM parsing reference
-- `technicalStructureImprovement.md` - Original improvement proposal
+- `docs/implementation/FIRECRAWL_DOCUMENTATION.md` - Firecrawl API reference
+- `docs/implementation/DOMPARSER_DOCUMENTATION.md` - DOM parsing reference
+- `docs/architecture/technicalStructureImprovement.md` - Original improvement proposal
 
 ---
 

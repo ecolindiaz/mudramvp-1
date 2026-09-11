@@ -50,3 +50,8 @@ venv/
 
 # Claude Code temp files
 tmpclaude-*-cwd
+
+# Working scratch files (diffs, scratch migrations, review dumps)
+tmp_*
+pr_diff*.txt
+*.tmp

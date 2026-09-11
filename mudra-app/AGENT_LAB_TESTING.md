@@ -421,7 +421,7 @@ After successful testing:
 
 - **Architecture:** `AGENT_LAB_INTEGRATION.md`
 - **Quick Start:** `AGENT_QUICK_START.md`
-- **Complete Summary:** `AGENT_LAB_COMPLETE.md`
+- **Complete Summary:** `docs/implementation/AGENT_LAB_COMPLETE.md`
 - **Project Context:** `.github/copilot-instructions.md`
 
 ## Support

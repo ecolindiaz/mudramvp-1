@@ -245,7 +245,7 @@ Full end-to-end testing required:
 - Check GitHub PR created successfully
 
 ### 4. Documentation Updates
-- Update IMPLEMENTATION_OVERVIEW.md with Agent Lab details
+- Update docs/implementation/IMPLEMENTATION_OVERVIEW.md with Agent Lab details
 - Add API endpoint documentation
 - Create user guide for Agent Lab
 - Document GitHub OAuth setup process

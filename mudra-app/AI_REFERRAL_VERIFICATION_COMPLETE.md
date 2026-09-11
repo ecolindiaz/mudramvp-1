@@ -203,7 +203,7 @@ model AIReferralAnalytics {
 - `AI_REFERRAL_TRACKING_IMPLEMENTATION.md` - Initial implementation
 - `AI_REFERRAL_PRODUCTION_GUIDE.md` - Production deployment
 - `AI_REFERRAL_TESTING_SUMMARY.md` - Testing procedures
-- `AGENT_LAB_COMPLETE.md` - GitHub agent integration
+- `docs/implementation/AGENT_LAB_COMPLETE.md` - GitHub agent integration
 
 ---
 

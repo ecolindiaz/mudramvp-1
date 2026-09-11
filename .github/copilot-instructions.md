@@ -272,7 +272,7 @@ FIRECRAWL_API_KEY=...
 - **Do** generate prompts before first analysis - checked in `runGeoAnalysisCore()`
 
 ## Documentation Files
-- `IMPLEMENTATION_OVERVIEW.md` - Recent UI/UX implementation details and component changes
+- `docs/implementation/IMPLEMENTATION_OVERVIEW.md` - Recent UI/UX implementation details and component changes
 - `docs/architecture/MERMAID_ARCHITECTURE.md` - Visual system diagrams (sequence, flow, architecture)
 - `docs/mudra-app/UNIFIED_ANALYSIS_IMPLEMENTATION.md` - Detailed unified service explanation
 - `docs/architecture/SYSTEM_ARCHITECTURE.md` - ASCII architecture diagrams

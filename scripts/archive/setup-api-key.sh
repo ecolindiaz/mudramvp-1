@@ -7,7 +7,7 @@ echo "================================"
 # Create .env file with the API key
 cat > .env << EOF
 # Firecrawl API Configuration
-FIRECRAWL_API_KEY=fc-302b86701ea44e928ddcfc42495a19a1
+FIRECRAWL_API_KEY=${FIRECRAWL_API_KEY:?set FIRECRAWL_API_KEY in your environment}
 
 # Optional: Custom API endpoint (if using self-hosted)
 # FIRECRAWL_API_URL=https://api.firecrawl.dev

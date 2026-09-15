@@ -169,7 +169,7 @@ GITHUB_TOKEN_ENCRYPTION_KEY=49e07043c1d5b9a326673ccae4b61f15295d0578abb0bc075c50
 E2B_API_KEY=e2b_04f07e4cd7ba5339c89786c7ba1e50c79b0a81f8
 
 # Database
-DATABASE_URL=postgresql://postgres.bqobjllkucuskllghosv...
+DATABASE_URL=postgresql://postgres.<project-ref>...
 ```
 
 ### 8. Testing Checklist

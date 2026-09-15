@@ -32,7 +32,7 @@ const newBetterAuthSecret = generateBetterAuthSecret();
 const webhookSecret = generateWebhookSecret();
 
 const updatedEnv = `# Database
-DATABASE_URL="postgresql://postgres.bqobjllkucuskllghosv:qn07kYcU0MUqxvDK@aws-0-us-east-1.pooler.supabase.com:6543/postgres"
+DATABASE_URL="${process.env.DATABASE_URL || 'postgresql://USER:PASSWORD@HOST:6543/postgres'}"
 
 # Better Auth (Required for registration)
 BETTER_AUTH_SECRET="${newBetterAuthSecret}"

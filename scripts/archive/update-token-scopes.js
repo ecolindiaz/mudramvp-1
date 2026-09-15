@@ -4,7 +4,7 @@ const crypto = require('crypto');
 require('dotenv').config();
 const { Pool } = require('pg');
 
-const FIREGEO_TOKEN = 'fsg_62bb494b47cbcfbaadd7634135ce73b46cd4cb53b7073f761e7d1d0afea0efef';
+const FIREGEO_TOKEN = process.env.FIREGEO_API_TOKEN;
 
 async function updateApiTokenScopes() {
   console.log('🔧 Updating API token scopes...\n');

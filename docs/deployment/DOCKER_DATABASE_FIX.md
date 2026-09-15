@@ -19,10 +19,10 @@ Your `.env.local` file should contain:
 
 ```bash
 # Connection pooling URL (for app queries)
-DATABASE_URL="postgresql://postgres.bqobjllkucuskllghosv:[YOUR-PASSWORD]@aws-0-us-east-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
+DATABASE_URL="postgresql://postgres.<project-ref>:[YOUR-PASSWORD]@aws-0-us-east-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
 
 # Direct connection (for migrations)
-DIRECT_URL="postgresql://postgres.bqobjllkucuskllghosv:[YOUR-PASSWORD]@aws-0-us-east-1.pooler.supabase.com:5432/postgres"
+DIRECT_URL="postgresql://postgres.<project-ref>:[YOUR-PASSWORD]@aws-0-us-east-1.pooler.supabase.com:5432/postgres"
 ```
 
 **Important:** Replace `[YOUR-PASSWORD]` with your actual Supabase database password.

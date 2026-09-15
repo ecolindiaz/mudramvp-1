@@ -262,7 +262,7 @@ Always use the **IPv4-compatible pooler endpoint**:
 DATABASE_URL="postgresql://user:pass@aws-0-us-east-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
 
 # ❌ WRONG - IPv6-only direct connection (Docker DNS fails)
-DATABASE_URL="postgresql://user:pass@db.bqobjllkucuskllghosv.supabase.com:5432/postgres"
+DATABASE_URL="postgresql://user:pass@db.<project-ref>.supabase.com:5432/postgres"
 ```
 
 ## Remaining Files with Violations (Not Fixed - Not Critical)

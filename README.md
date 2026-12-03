@@ -19,10 +19,6 @@ Being precise about what is not mine:
   components copied into the project by the CLI, as that library intends. About 33 of the current 38
   files arrived that way in the initial dashboard commit. The dashboard layouts, charts and
   feature components built on top of them are mine.
-- **A collaborator.** Hong Xu contributed ~17 commits in October–November 2025, concentrated on the
-  Content Lab campaign-generation feature. Everything else is mine (two git identities,
-  `emirivero2006@gmail.com` and `ecolindiaz`, are both me; the `Nano`/`EmiCorleone` account is my
-  own second account and appears mostly on merge commits).
 
 Two things named in older documentation are **no longer in this repository**, and I want to be
 explicit rather than leave stale references implying more code than exists:
